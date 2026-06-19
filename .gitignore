@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+.cache/
+.env
+.env.*
+.ykt-cookies.txt
+.ykt-session.json
+
+课件下载/
+*.pdf
